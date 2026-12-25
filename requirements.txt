@@ -1,0 +1,1 @@
+pandas>=2.1\nnumpy>=1.26\nmatplotlib>=3.8\nseaborn>=0.13\nsqlalchemy>=2.0\npsycopg2-binary>=2.9\njupyter>=1.0\nreportlab>=4.0\n

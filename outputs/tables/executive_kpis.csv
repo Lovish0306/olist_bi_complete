@@ -1,0 +1,13 @@
+metric,value,definition
+Total orders,99441.0,all statuses
+Delivered orders,96478.0,order status = delivered
+Delivered item GMV,13221498.11,"BRL; item prices, freight excluded"
+Delivered freight value,2198275.64,BRL; reported separately
+Average item GMV per order,137.04,BRL
+Unique delivered customers,93358.0,customer_unique_id
+Repeat customer rate,3.0,%; customers with 2+ delivered orders
+Inactive customer proxy,59.18,%; last purchase >180 days before dataset max date
+Average review score,4.16,out of 5; orders with review
+Average delivery time,12.56,days from purchase to delivered timestamp
+Delivered orders later than estimate,8.11,% of delivered orders
+Daily GMV anomaly days,2.0,mean +/- 3 population standard deviations

@@ -1,0 +1,1 @@
+Nine original Olist CSV tables are included under raw/. Processed delivered order-item facts are in processed/. Source: Olist Brazilian E-Commerce Public Dataset. Retain attribution and follow CC BY-NC-SA 4.0 terms.
